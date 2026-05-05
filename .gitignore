@@ -1,0 +1,34 @@
+# 依赖
+node_modules/
+
+# 本地测试库与 Obsidian 配置（可能含路径、插件状态等）
+Test_Vault/
+
+# 与源码重复的构建副本目录
+plugin/
+
+# 本地 AI / IDE 配置
+.claude/
+.cursor/
+
+# 发布产物（本地执行 npm run release:zip 后生成；也可用 GitHub Actions）
+release/*.zip
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 编辑器
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# 其他文件
+Design_Summary/

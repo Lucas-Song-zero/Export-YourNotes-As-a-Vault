@@ -1,0 +1,10 @@
+{
+  "id": "export-notes-with-attachments",
+  "name": "Export Notes with Attachments",
+  "version": "1.0.0",
+  "description": "Export selected notes and their embedded attachments to a new vault.",
+  "author": "Chanson Song",
+  "authorUrl": "https://github.com/Lucas-Song-zero",
+  "isDesktopOnly": false,
+  "minAppVersion": "0.15.0"
+}
