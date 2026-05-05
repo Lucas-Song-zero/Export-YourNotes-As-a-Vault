@@ -1,17 +1,13 @@
 # Export Notes with Attachments（Obsidian 插件）
 
-将当前笔记、文件管理器中选中的笔记，或通过列表勾选的笔记，连同嵌入附件一并导出到库内指定文件夹，并保持原有目录结构。
+将当前笔记、文件管理器中选中的笔记，或通过列表勾选的笔记，连同嵌入附件一并导出到库内指定文件夹，并保持原有目录结构。(可以作为一个新的ob vault导出)
 
 ## 仓库结构
 
 | 路径 | 说明 |
 |------|------|
 | `obsidian-export-notes-with-attachments/` | **插件源码与构建入口**（`main.ts`、`manifest.json`、`styles.css` 等） |
-| `架构设计总结.md` | 中文架构说明 |
-| `Export_Plugin_Architecture.md` | 较详细的架构与流程说明 |
 | `release/` | 本地打包后的 ZIP 输出目录（仅 `.zip` 被忽略，不提交到 Git） |
-
-本地测试用的 `Test_Vault/`、重复的 `plugin/` 构建副本、`.claude/` 等已在 `.gitignore` 中排除，请勿将个人笔记库或密钥提交到远程仓库。
 
 ## 从源码安装
 
@@ -66,7 +62,3 @@ npm run dev
 ## 许可证
 
 MIT（见 `obsidian-export-notes-with-attachments/package.json`）。
-
-## manifest 维护
-
-将 `manifest.json` 中的 `author`、`authorUrl` 替换为你自己的信息后再对外发布。
